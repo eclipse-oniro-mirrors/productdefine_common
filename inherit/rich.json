@@ -78,6 +78,10 @@
         {
           "component": "udmf",
           "features": []
+        },
+        {
+          "component": "model_manager_service",
+          "features": []
         }
       ]
     },
