@@ -919,7 +919,9 @@
         },
         {
           "component": "distributed_hardware_fwk",
-          "features": []
+          "features": [
+            "distributed_hardware_fwk_cap_active_query_switch = true"
+          ]
         },
         {
           "component": "distributed_camera",
